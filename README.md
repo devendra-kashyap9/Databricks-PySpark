@@ -73,7 +73,11 @@ Work with arrays, maps, structs, nested JSON, complex schemas, and hierarchical 
 
 Explore data validation, null handling, malformed records, schema validation, and techniques for building reliable data processing workflows.
 
-15. Real-World PySpark Projects
+15. Delta Lake
+
+Delta Lake concept hands on Version check and Liquid Clustering.
+
+17. Real-World PySpark Projects
 
 Apply the concepts learned throughout the tutorial to practical data engineering problems and end-to-end ETL workflows.
 
